@@ -1,0 +1,29 @@
+{
+  "name": "csit5760-learning-credential",
+  "version": "1.0.0",
+  "description": "CSIT5760 Individual Project - Non-transferable NFT Learning Credential Platform",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HKUSTZhangBokai/CSIT5760-Learning-Credential.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/HKUSTZhangBokai/CSIT5760-Learning-Credential/issues"
+  },
+  "homepage": "https://github.com/HKUSTZhangBokai/CSIT5760-Learning-Credential#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^18.0.10",
+    "hardhat": "^2.22.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1"
+  }
+}
